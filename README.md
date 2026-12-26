@@ -1,57 +1,70 @@
-<div align="center">
-
 # Mahadi Hassan Shova
-### IT Support & Networking · Vienna, Austria
 
-Practical troubleshooting, reliable connectivity and continuous learning.
+**IT Support & Network Administration · Vienna, Austria**
 
-[Portfolio](https://hmahadi810.github.io/) · [LinkedIn](https://www.linkedin.com/in/hmahadi810/) · [Network case studies](https://github.com/hmahadi810/networking-labs)
+[Portfolio](https://hmahadi810.github.io/) · [LinkedIn](https://www.linkedin.com/in/hmahadi810/) · [Network case studies](https://hmahadi810.github.io/network-case-studies.html) · [CV in English (PDF)](https://hmahadi810.github.io/assets/Mahadi_Hassan_Shova_CV_EN.pdf) · [Lebenslauf auf Deutsch (PDF)](https://hmahadi810.github.io/assets/Mahadi_Hassan_Shova_CV_DE.pdf)
 
-</div>
+I troubleshoot connectivity from the fibre link to the customer router. At Suchona Broadband in Bangladesh, I worked on fibre installations, MikroTik routers and subscriber connections. In Austria, I supported users on site and worked with remote support teams to resolve hardware, software and network issues.
 
----
+I’m currently writing my MSc thesis in Computer Science at the University of Vienna. I’m open to IT support, network technician, junior network engineer and network administrator roles across Austria, and I’m willing to relocate.
 
-## About me
+## Certifications
 
-I am an IT and networking professional based in Vienna, with on-site IT support experience in Austria and ISP network administration experience in Bangladesh. I am pursuing an **MSc in Computer Science at the University of Vienna** and preparing for **Cisco CCNA** through guided networking practice.
+| Credential | Earned | Certificate |
+| --- | --- | --- |
+| **Cisco Certified Network Associate (CCNA)** | Dec 2026 | [View PDF](https://hmahadi810.github.io/assets/cisco-ccna.pdf) |
+| **CompTIA A+** | Dec 2026 | [View PDF](https://hmahadi810.github.io/assets/comptia-a-plus.pdf) |
+| **Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate** | Dec 2026 | [View PDF](https://hmahadi810.github.io/assets/microsoft-365-administrator.pdf) |
+| **Microsoft Certified: Azure Administrator Associate** | Nov 2026 | [View PDF](https://hmahadi810.github.io/assets/azure-administrator.pdf) |
 
-**Open to:** IT Support, Network Technician, Junior Network Engineer and Network Administrator opportunities across Austria. Willing to relocate.
+## Professional experience
 
-## Practical experience
+**On-site IT & Network Support Technician · Tech Domain Pty Ltd**  
+Austria · Nov 2024 – Jul 2025
 
-- **Tech Domain · IT and Network Support Engineer** — on-site support in Vienna, hardware troubleshooting, software deployment, network diagnostics and coordination with the support desk. Tools included Microsoft Teams, AnyDesk and PuTTY.
-- **Suchona Broadband · Network Administrator** — fibre deployment, Cat5/Cat6 cabling and RJ45 termination, MikroTik/router configuration, radio devices and connectivity troubleshooting.
+- Installed PCs, peripherals and network equipment at client sites.
+- Diagnosed hardware, software and connectivity issues, documented service work and coordinated troubleshooting with remote teams using AnyDesk, PuTTY and Microsoft Teams.
 
-## Technical focus
+**Network Administrator / ISP Network Technician · Suchona Broadband**  
+Daudkandi, Bangladesh · Jan 2020 – Feb 2023
 
-| Area | Skills and tools |
+- Configured MikroTik routers, PPPoE authentication and bandwidth queues for subscriber connections.
+- Installed wireless access points and radio links. Traced routing and LAN/WAN faults to restore customer connectivity.
+
+**Field Network Technician · Suchona Broadband**  
+Daudkandi, Bangladesh · 2017 – 2019
+
+- Installed and spliced fibre, measured optical power and used OTDR to locate faults.
+- Serviced GPON/EPON connections, splitters and ONU/ONT devices. Terminated and tested Cat5/Cat6 cabling.
+
+## Selected technical work
+
+| Project | What I worked on |
 | --- | --- |
-| Networking | TCP/IP, LAN/WAN, MikroTik, Wi-Fi, structured cabling, ping, traceroute |
-| Support | Windows, Linux/Ubuntu, Microsoft 365, device setup, AnyDesk, PuTTY |
-| CCNA preparation | VLANs, switching, routing, OSPF, STP, LACP, DNS/DHCP, port security |
-| Research & analysis | Python, Jupyter Notebook, RIPE Atlas, Matplotlib, Docker |
-| Additional knowledge | CCTV installation; Azure familiarity without professional Azure projects |
+| [Networking labs and case studies](https://hmahadi810.github.io/network-case-studies.html) | Practised VLANs, OSPF, STP and EtherChannel in Cisco simulations. Documented an office VLAN/DHCP/ACL design, an OSPF troubleshooting scenario and a resilient switching design, with checks for device validation. |
+| [RIPE Atlas routing-loop analysis](https://hmahadi810.github.io/#projects) | Processed IPv4 and IPv6 traceroute data in Python, identified repeated hops and visualised the results in Jupyter. |
 
-## Selected work
+## Academic projects
 
-| Project | What to explore |
-| --- | --- |
-| [IT portfolio](https://hmahadi810.github.io/) | Experience, education, certificates and German/English CVs |
-| [Networking labs & solution designs](https://github.com/hmahadi810/networking-labs) | Office VLAN/DHCP/ACL design, OSPF fault isolation and resilient switching; configuration references and acceptance tests |
-| [RIPE Atlas routing-loop analysis](https://hmahadi810.github.io/#research) | IPv4/IPv6 traceroute analysis, chunked JSON processing, CSV summaries and visualisation |
+**Master’s thesis · Update delivery in unreliable IoT networks**  
+University of Vienna · In progress · Supervisor: Dr. Atakan Aral
 
-The networking collection distinguishes guided practice screenshots from solution designs awaiting device validation. CCNA certification is in preparation.
+I’m comparing how delivery policies affect simulated updates over LoRaWAN, NB-IoT and LTE-M when connections fail. I’m studying three outcomes: how many devices receive the complete update, how long delivery takes and how much energy it uses.
 
-## Training & education
+**Bachelor’s project · Vehicle number plate recognition**  
+Hamdard University Bangladesh · Jan 2022 – Oct 2022
 
-- **MSc Computer Science** — University of Vienna, ongoing.
-- **BSc Computer Science and Engineering** — Hamdard University Bangladesh.
-- **Operating Systems Basics** — Cisco Networking Academy, course completed October 2026.
-- **CompTIA A+ (1001–1002)** — New Horizons, 80-hour course completion, November 2021.
-- **Computer Office Application** — Bangladesh Technical Education Board, 360 hours, Grade A+.
+My team built and tested a Python pipeline that used OpenCV to detect number plates and OCR to read the characters. We evaluated how changes in lighting and camera angle affected recognition.
 
-**Languages:** English B2 · German B1 (in progress), conversational · Bangla native.
+## Education
 
----
+- **MSc in Computer Science** · University of Vienna, Austria · Oct 2023 – present
+- **BSc in Computer Science and Engineering** · Hamdard University Bangladesh · Mar 2018 – Oct 2022
 
-Interested in my work? [View my portfolio](https://hmahadi810.github.io/) or [connect on LinkedIn](https://www.linkedin.com/in/hmahadi810/).
+## Additional training
+
+- **Cisco Networking Academy** · Three-course CCNA curriculum and Operating Systems Basics · 2026
+- **New Horizons** · CompTIA A+ training, 80 hours · 2021
+- **Bangladesh Technical Education Board** · Computer Office Application, 360 hours · Grade A+
+
+**Languages:** Bangla (native) · English (C1) · German (conversational, working towards B1)
