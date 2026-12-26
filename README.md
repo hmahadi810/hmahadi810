@@ -1,8 +1,14 @@
+<div align="center">
+
 # Mahadi Hassan Shova
 
 **IT Support & Network Administration · Vienna, Austria**
 
+
+
 [Portfolio](https://hmahadi810.github.io/) · [LinkedIn](https://www.linkedin.com/in/hmahadi810/) · [Network case studies](https://hmahadi810.github.io/network-case-studies.html) · [CV in English (PDF)](https://hmahadi810.github.io/assets/Mahadi_Hassan_Shova_CV_EN.pdf) · [Lebenslauf auf Deutsch (PDF)](https://hmahadi810.github.io/assets/Mahadi_Hassan_Shova_CV_DE.pdf)
+
+</div>
 
 I troubleshoot connectivity from the fibre link to the customer router. At Suchona Broadband in Bangladesh, I worked on fibre installations, MikroTik routers and subscriber connections. In Austria, I supported users on site and worked with remote support teams to resolve hardware, software and network issues.
 
@@ -63,8 +69,18 @@ My team built and tested a Python pipeline that used OpenCV to detect number pla
 
 ## Additional training
 
-- **Cisco Networking Academy** · Three-course CCNA curriculum and Operating Systems Basics · 2026
-- **New Horizons** · CompTIA A+ training, 80 hours · 2021
-- **Bangladesh Technical Education Board** · Computer Office Application, 360 hours · Grade A+
+- **CCNA: Enterprise Networking, Security, and Automation** · The Open University Cisco ITC (Cisco Networking Academy) · Nov 2026  
+  Credential ID: `1e7378b1-2f68-46aa-8966-1903a2d80d14`
+- **CCNA: Switching, Routing, and Wireless Essentials** · The Open University Cisco ITC (Cisco Networking Academy) · Nov 2026  
+  Credential ID: `e07a1b63-2750-49ef-9574-62cfa345112d`
+- **CCNA: Introduction to Networks** · The Open University Cisco ITC (Cisco Networking Academy) · Nov 2026  
+  Credential ID: `698aa876-2fbc-4a29-8660-4585a8ae3316`
+- **Operating Systems Basics** · Cisco Networking Academy · Oct 2026  
+  Covered Windows architecture, Linux shell/services/security, and mobile OS connectivity.
+- **CompTIA A+ training** · New Horizons · 80 hours · 2021
+- **Computer Office Application** · Bangladesh Technical Education Board · 360 hours · Grade A+
 
-**Languages:** Bangla (native) · English (C1) · German (conversational, working towards B1)
+## Additional information
+
+- **Driving Licence:** Austria Category B — theory exam passed; practical exam pending (expected completion: Jan 2027)
+- **Languages:** Bangla (native) · English (C1) · German (conversational, working towards B1)
